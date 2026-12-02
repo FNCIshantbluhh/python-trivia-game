@@ -1,0 +1,20 @@
+DISPLAY welcome and instructions
+READ player name
+WHILE game should continue:
+    SET score = 0
+    FOR each question:
+        DISPLAY question and four choices
+        READ answer and convert to uppercase
+        IF answer is correct:
+            INCREMENT score
+            DISPLAY "Correct!"
+        ELSE:
+            DISPLAY "Incorrect" and the correct answer
+    DISPLAY final score
+    IF all answers are correct: DISPLAY excellent feedback
+    ELIF at least half are correct: DISPLAY good-effort feedback
+    ELSE: DISPLAY practice feedback
+    ASK "Would you like to play again? (yes/no)"
+    IF answer is yes: start a new round
+    ELSE: stop game loop
+DISPLAY thank-you message

@@ -1,0 +1,5 @@
+Unit 1 Verification Report
+1. Python compilation: Passed.
+2. Scripted terminal run: Completed two rounds, showed immediate answer feedback, displayed the score-based message, reset the score for round two, and exited on "no".
+3. Loop behavior: The second round started after "yes" and the program thanked the player after "no".
+4. Manual interaction check: Run `python main.py` and try correct answers, wrong answers, lowercase answers, and an invalid choice.
